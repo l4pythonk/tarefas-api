@@ -1,7 +1,6 @@
 # API de Tarefas (Spring Boot)
 
-API REST simples para cadastrar, listar, buscar, atualizar e remover tarefas, contendo nome, data de entrega e responsavel. O requisito de mostrar o RU vale apenas para os prints do Postman; a API nao tem campo especifico para isso.
-
+API REST simples para cadastrar, listar, buscar, atualizar e remover tarefas, contendo nome, data de entrega e responsavel.
 ## Endpoints
 - `POST /api/tarefas` - cria tarefa.
 - `GET /api/tarefas` - lista todas.
@@ -25,9 +24,6 @@ API REST simples para cadastrar, listar, buscar, atualizar e remover tarefas, co
   - `DB_USER` (padrao: `root`)
   - `DB_PASS` (padrao: `password`)
 - Subir API: `./mvnw spring-boot:run`
-
-## Postman / evidencias do trabalho
-- Para os prints exigidos (create/list/update/delete), inclua seu nome e RU em `nome` ou `responsavel` (ex.: `Fulano - RU123456`). Isso basta para comprovar cada etapa no PDF do trabalho.
 
 ## Exemplos curl
 - Criar: `curl -X POST http://localhost:8080/api/tarefas -H "Content-Type: application/json" -d '{"nome":"Trabalho","dataEntrega":"2025-12-10","responsavel":"Fulano"}'`
