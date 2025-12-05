@@ -12,7 +12,7 @@ API REST simples para cadastrar, listar, buscar, atualizar e remover tarefas, co
 ## Exemplo de payload
 ```json
 {
-  "nome": "Trabalho de BD",
+  "nome": "Desemnvolvimento de API",
   "dataEntrega": "2025-12-10",
   "responsavel": "Fulano"
 }
