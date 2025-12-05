@@ -25,7 +25,6 @@ API REST simples para cadastrar, listar, buscar, atualizar e remover tarefas, co
   - `DB_USER` (padrao: `root`)
   - `DB_PASS` (padrao: `password`)
 - Subir API: `./mvnw spring-boot:run`
-- Testes de integracao (MockMvc + H2 em memoria): `./mvnw test`
 
 ## Postman / evidencias do trabalho
 - Para os prints exigidos (create/list/update/delete), inclua seu nome e RU em `nome` ou `responsavel` (ex.: `Fulano - RU123456`). Isso basta para comprovar cada etapa no PDF do trabalho.

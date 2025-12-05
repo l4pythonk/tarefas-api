@@ -23,6 +23,7 @@ import java.util.Optional;
 @RestController
 @RequestMapping("/api/tarefas")
 @CrossOrigin(origins = "*")
+@SuppressWarnings("null") // evita alerta de null-safety do IDE sobre save retornando nulo
 public class TarefaController {
 
     private final TarefaRepository tarefaRepository;
